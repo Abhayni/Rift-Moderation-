@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Obsidian Liquid</string>
+    <string name="launcher_subtitle">Craft your perfect launcher experience.</string>
+    <string name="companion_demo_badge">Companion Preview · Demo Mode</string>
+    <string name="remote_clock_widget_label">Obsidian Clock</string>
+    <string name="notification_listener_label">Obsidian Liquid Notifications</string>
+</resources>

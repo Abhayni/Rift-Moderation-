@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Liquid",
+  "description": "AMOLED and smoky liquid glass Android launcher with full customization, Widget Studio, Wallpaper Studio, App Drawer, and companion panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
